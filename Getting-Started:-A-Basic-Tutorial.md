@@ -24,3 +24,7 @@ Open your favorite Python command-line interpreter and enter:
 `from asap import *`
 
 Ran smoothly without exceptions? Perfect. You are good to go.
+
+## Getting to know ASAP - a basic tutorial
+For demonstrating the power of ASAP, we will try our luck with the non-trivial task of predicting phosphorylation sites along protein sequences. Specifically we will focus on phosphoserine. Inside the _data/phosphoserine_ sub-directory, we have a toy dataset of phosphorylated proteins in the human proteome, taken from [UniProt](http://www.uniprot.org/). As the sole purpose of this dataset is providing an example for this tutorial, we didn't put a lot of efforts in creating and validating it, and it might be incomplete. Hence we do not recommend using it outside of this tutorial.
+
