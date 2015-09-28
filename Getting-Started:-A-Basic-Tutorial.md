@@ -12,7 +12,7 @@ ASAP is dependent on the following Python packages:
 Tip: getting these packages is very easy using [Anaconda](http://continuum.io/downloads).
 
 ### Installing ASAP
-For lack of demand from the public, we haven't yet bothered writing a proper installation script for the package, so you will have to simply clone it directly from GitHub:
+For lack of demand from users so far, we haven't yet bothered writing a proper installation script for the package, so you will have to simply clone it directly from GitHub:
 
 `git clone https://github.com/ddofer/asap.git /choose/your/favorite/location`
 
