@@ -109,7 +109,7 @@ You will immediately get an output binary string (comprised of 1s and 0s), indic
 ### Summary
 I hope that this short tutorial helped you getting started with ASAP. Although we covered only the basics, ASAP is a highly configurable framework. In order to learn about its full feature repertoire, use the builtin _dir_ and _help_ Python methods to read the great documentation of the various module components.
 
-To learn more about the underlying algorithm, please read our paper "ASAP: A Machine-Learning Framework for Local Protein Properties". If you found our work to be useful for your research, please cite it.
+To learn more about the underlying algorithm, please read our paper "ASAP: A Machine-Learning Framework for Local Protein Properties". **If you found our work to be useful for your research, please cite it.**
 
 ## Contact us
 
