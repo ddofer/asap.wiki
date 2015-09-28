@@ -28,3 +28,26 @@ Ran smoothly without exceptions? Perfect. You are good to go.
 ## Getting to know ASAP - a basic tutorial
 For demonstrating the power of ASAP, we will try our luck with the non-trivial task of predicting phosphorylation sites along protein sequences. Specifically we will focus on phosphoserine. Inside the _data/phosphoserine_ sub-directory, we have a toy dataset of phosphorylated proteins in the human proteome, taken from [UniProt](http://www.uniprot.org/). As the sole purpose of this dataset is providing an example for this tutorial, we didn't put a lot of efforts in creating and validating it, and it might be incomplete. Hence we do not recommend using it outside of this tutorial.
 
+For convenience, I will assume that you save all files to your homedir; use whatever paths you like instead.
+
+### Step 1 - Windows and features extraction
+Using ASAP requires having a dataset of annotated sequences in LF format. Inside _data/phosphoserine_ there are two files: _annotated_seqs.lf_, which contains the full dataset of 4758 sequences, and _annotated_seqs_demo.lf_, which contains only the first 1013. Because we want things to run in a reasonable amount of time, and care less about performance right now, we will use the latter:
+
+`annotated_seqs_file = open('<path_to_asap>/data/phosphoserine/annotated_seqs_demo.lf', 'rb')`
+
+You will also have to choose where to save the extracted windows with features:
+
+csv_output_file = open('~/window_features.csv', 'wb')
+
+If you haven't already, now is a good time to import ASAP:
+
+`from asap import *`
+
+First, we need to define the window extraction parameters we are going to use. We will use the default parameters, except that we are going to filter all the windows that are not serine-centered, having the prior knowledge that only serine residues undergo phosphoserine so including windows of all the other 19 amino-acids is a waste of CPU time and disk storage.
+
+`
+def windows_filter(window):
+    return window.get_aa_seq()[window_extraction_params.window_hot_index] == 'S'
+
+window_extraction_params = WindowExtractionParams(windows_filter = windows_filter)
+`
