@@ -31,7 +31,7 @@ For demonstrating the power of ASAP, we will try our luck with the non-trivial t
 For convenience, I will assume that you save all files to your homedir; use whatever paths you like instead.
 
 ### Step 1 - Extract windows and features
-Using ASAP requires having a dataset of annotated sequences in LF format. Inside _data/phosphoserine_ there are two files: _annotated_seqs.lf_, which contains the full dataset of 4758 sequences, and _annotated_seqs_demo.lf_, which contains only the first 1013. Because we want things to run in a reasonable amount of time, and care less about performance right now, we will use the latter:
+Using ASAP requires having a dataset of annotated sequences in LF format. Inside _data/phosphoserine_ there are two files: _annotated_seqs.lf_, which contains the full dataset of 4758 sequences, and _annotated_seqs_demo.lf_, which contains only the first 1013 records. Because we want things to run in a reasonable amount of time, and care less about performance right now, we will use the latter:
 
 `annotated_seqs_file = open('<path_to_asap>/data/phosphoserine/annotated_seqs_demo.lf', 'rb')`
 
