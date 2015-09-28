@@ -35,9 +35,9 @@ Using ASAP requires having a dataset of annotated sequences in LF format. Inside
 
 `annotated_seqs_file = open('<path_to_asap>/data/phosphoserine/annotated_seqs_demo.lf', 'rb')`
 
-You will also have to choose where to save the extracted windows with features:
+Choose where to save the extracted windows with features:
 
-csv_output_file = open('~/window_features.csv', 'wb')
+`csv_output_file = open('~/window_features.csv', 'wb')`
 
 If you haven't already, now is a good time to import ASAP:
 
