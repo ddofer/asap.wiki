@@ -61,7 +61,7 @@ When it's done, don't forget to close open files:
 
 `csv_output_file.close()`
 
-In fact ASAP is mainly a feature engineering framework, and you may, if you like, use it only for extracting features, later processing the output CSV file with your own preferred pipeline (you can also aid the method _get_windows_data_). However, ASAP can further help you to apply standard ML pipelines on top of the extracted features, obtaining descent results with minimal efforts. That's what we are going to do in the rest of the tutorial.
+In fact ASAP is mainly a feature engineering framework, and you may, if you like, use it only for extracting features, later processing the output CSV file with your own preferred pipeline (you can also aid the method _get_windows_data_). However, ASAP can further help you to apply standard ML pipelines on top of the extracted features, obtaining decent results with minimal efforts. That's what we are going to do in the rest of the tutorial.
 
 ### Step 2 - Train and estimate a model
 We will now use the extracted windows with features to train and estimate a ML model using a standard cross-validation (CV) procedure.
