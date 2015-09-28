@@ -45,8 +45,6 @@ If you haven't already, now is a good time to import ASAP:
 
 First, we need to define the window extraction parameters we are going to use. We will use the default parameters, except that we are going to filter all the windows that are not serine-centered, having the prior knowledge that only serine residues undergo phosphoserine so including windows of all the other 19 amino-acids is a waste of CPU time and disk storage.
 
-`def windows_filter(window):`
-`    return window.get_aa_seq()[window_extraction_params.window_hot_index] == 'S'`
-
+`def windows_filter(window): return window.get_aa_seq()[window_extraction_params.window_hot_index] == 'S'`
 `window_extraction_params = WindowExtractionParams(windows_filter = windows_filter)`
 
