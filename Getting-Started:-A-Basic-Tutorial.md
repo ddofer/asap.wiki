@@ -72,7 +72,7 @@ Because we are short in time, we will use a simple linear SVM model:
 
 `classifiers = [LinearSVC(class_weight = 'auto')]`
 
-We will load the CSV file you have just generated:
+Load the CSV file you have just generated:
 
 `import pandas as pd`
 
