@@ -82,7 +82,7 @@ We will also accelerate things up a bit by using only 3 folds. Let's go:
 
 `window_classifier, performance = train_window_classifier(windows_data_frame, classifiers = classifiers, n_folds = 3)` 
 
-Again, let it run 10-20 minutes, it has quite some data to crunch. When it finishes, you will have a trained classifier (_window_classifier_) and a list of various performance parameters (_performance_, composed of: f1 score, AUC, sensitivity, precision, specificity and a confusion matrix).
+Again, let it run 10-20 minutes; it has some data to crunch. When it finishes, you will have a trained classifier (_window_classifier_) and a list of various performance parameters (_performance_, composed of: f1 score, AUC, sensitivity, precision, specificity and a confusion matrix).
 
 You can see that even with these minimal settings, we got non-trivial results (AUC = 75%, sensitivity = 63%, precision = 21%). As we said in this beginning, the focus of this tutorial is to get you familiar with the basics of ASAP, not obtaining fully-optimized results. In particular, we used only part of the full (potentially incomplete as well) dataset, and used default settings.
 
