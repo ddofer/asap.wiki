@@ -100,7 +100,7 @@ You can now create a peptide predictor, and use Pickle to dump it into a file fo
 
 ### Step 3 - Use your trained model
 
-After training a classifier, you can use your derived peptide predictor to easily predict annotations for a new sequence:
+After training a classifier, you can use your derived peptide predictor to easily predict annotations for new sequences:
 
 `peptide_predictor.predict_annotations('MVLSPADKTNVKAAWGKVGAHAGEYGAEALERMFLSFPTTKTYFPHFDLSHGSAQVKGHGKKVADALTNAVAHVDDMPNALSALSDLHAHKLRVDPVNFKLLSHCLLVTLAAHLPAEFTPAVHASLDKFLASVSTVLTSKYR')`
 
