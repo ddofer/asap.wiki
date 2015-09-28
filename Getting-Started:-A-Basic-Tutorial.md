@@ -43,9 +43,16 @@ If you haven't already, now is a good time to import ASAP:
 
 `from asap import *`
 
-First, we need to define the window extraction parameters we are going to use. We will use the default parameters, except that we are going to filter all the windows that are not serine-centered, having the prior knowledge that only serine residues undergo phosphoserine so including windows of all the other 19 amino-acids is a waste of CPU time and disk storage.
+First, we need to define the window extraction parameters we are going to use. We will use the default parameters (meaning default features), except that we are going to filter all the windows that are not serine-centered, having the prior knowledge that only serine residues undergo phosphoserine so including windows of all the other 19 amino-acids is a waste of CPU time and disk storage.
 
 `def windows_filter(window): return window.get_aa_seq()[window_extraction_params.window_hot_index] == 'S'`
 
 `window_extraction_params = WindowExtractionParams(windows_filter = windows_filter)`
 
+That's it. You are ready to extract:
+
+`extract_windows_from_file(annotated_seqs_file, extract_annotations = True, csv_output_file = csv_output_file, window_extraction_params = window_extraction_params)`
+
+Let it run for 10-20 minutes. It needs to produce a pretty big (163MB) CSV file containing 68807 windows, each having 735 features.
+
+In fact ASAP is mainly a feature engineering framework, and you may, if you like, use it only for extracting features, later processing the output CSV file with your own preferred pipeline (you can also aid the method _get_windows_data_). However, ASAP can further help you to apply standard ML pipelines on top of the extracted features, obtaining descent results with minimal efforts. That's what we are going to do in the rest of the tutorial.
