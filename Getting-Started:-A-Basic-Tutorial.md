@@ -16,7 +16,7 @@ For lack of demand from users so far, we haven't yet bothered writing a proper i
 
 `git clone https://github.com/ddofer/asap.git /choose/your/favorite/location`
 
-Make sure that the _py/_ sub-directory is in your PYTHONPATH whenever you want to use ASAP.
+Make sure that the _py/_ sub-directory is in your _PYTHONPATH_ whenever you use ASAP.
 
 ### Testing
 Open your favorite Python command-line interpreter and enter:
