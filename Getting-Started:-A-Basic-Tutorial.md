@@ -8,4 +8,5 @@ ASAP is dependent on the following Python packages:
 * NumPy
 * Pandas
 * scikit-learn
+
 Tip: getting these packages can be a lot easier using [Anaconda](http://continuum.io/downloads).
